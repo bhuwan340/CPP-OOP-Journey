@@ -9,18 +9,18 @@ This repository represents my learning journey in C++, focusing on understanding
 | No. | Topic | Status |
 |---|---|---|
 | 01 | Classes and Objects | ✅ Published |
-| 02 | Enumeration | ⏳ Pending |
-| 03 | Friend Function | ⏳ Pending |
-| 04 | Encapsulation and Abstraction | ⏳ Pending |
-| 05 | Inheritance, Constructors and Destructors | ⏳ Pending |
-| 06 | Polymorphism | ⏳ Pending |
-| 07 | Function Overloading | ⏳ Pending |
-| 08 | Templates | ⏳ Pending |
-| 09 | Operator Overloading | ⏳ Pending |
-| 10 | Type Conversion | ⏳ Pending |
-| 11 | File Handling | ⏳ Pending |
-| 12 | Dynamic Memory Allocation | ⏳ Pending |
-| 13 | Structures | ⏳ Pending |
+| 02 | Enumeration and Inline Functions | ✅ Published |
+| 03 | Friend Function | ✅ Published |
+| 04 | Encapsulation and Abstraction | ✅ Published |
+| 05 | Inheritance, Constructors and Destructors | ✅ Published |
+| 06 | Polymorphism | ✅ Published |
+| 07 | Function Overloading | ✅ Published |
+| 08 | Templates | ✅ Published |
+| 09 | Operator Overloading | ✅ Published |
+| 10 | Type Conversion | ✅ Published |
+| 11 | File Handling | ✅ Published |
+| 12 | Dynamic Memory Allocation | ✅ Published |
+| 13 | Structures | ✅ Published |
 
 ## 📂 Repository Structure
 
@@ -28,7 +28,7 @@ This repository represents my learning journey in C++, focusing on understanding
 CPP-OOP-Journey/
 │
 ├── 01-Classes-and-Objects/
-├── 02-Enumeration/
+├── 02-Enumeration-and-Inline-Functions/
 ├── 03-Friend-Function/
 ├── 04-Encapsulation-and-Abstraction/
 ├── 05-Inheritance,Constructor and Deconstructor/
@@ -54,7 +54,7 @@ CPP-OOP-Journey/
 
 ## 💻 Running the Programs
 
-You need a C++ compiler such as GCC (g++) to compile and run the programs.
+You need a C++ compiler such as GCC (`g++`) to compile and run the programs.
 
 **Compile:**
 
@@ -86,7 +86,11 @@ Replace `filename.cpp` with the name of the program you want to execute.
 
 ## 📈 Learning Progress
 
-This repository is updated gradually, with each topic organized in its own folder and published through separate Git commits.
+**13 out of 13 topics published!**
+
+All topic folders have been organized and uploaded individually, with separate Git commits for each topic.
+
+This repository will continue to evolve as I improve my C++ knowledge, refine existing programs, and explore more advanced programming concepts.
 
 ## 👨‍💻 Author
 
