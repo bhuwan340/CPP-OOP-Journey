@@ -1,0 +1,27 @@
+
+# C++ compiled executables
+*.exe
+*.out
+
+# Object and compiled files
+*.o
+*.obj
+
+# Debug and build directories
+Debug/
+Release/
+build/
+cmake-build-*/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
